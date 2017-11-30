@@ -1,6 +1,7 @@
 Welcome to the VRMaze wiki!
 
 ToDo -
+
       * Highscore Board
 
       * Start Area
