@@ -1,13 +1,11 @@
 Welcome to the VRMaze wiki!
 
-ToDo -
-
-      * Highscore Board
+To Do -
 
       * Start Area
 
-      * End Area
+      * Anticheat
 
-      * Anticheat for helpers
-
-      * Possible change of maze everytime person finishes
+      * Better maze change ?
+      
+      * Highscore fix
